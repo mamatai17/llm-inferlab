@@ -1,0 +1,5 @@
+model,decode,batch_size,latency_s,completion_tokens,tok_per_sec
+Qwen/Qwen2.5-3B-Instruct,sample_balanced,1,29.461555500049144,128,4.344645006940875
+Qwen/Qwen2.5-3B-Instruct,sample_balanced,2,16.784133800072595,263,15.669560498788591
+Qwen/Qwen2.5-3B-Instruct,sample_balanced,4,25.323286000057124,521,20.57394921017852
+Qwen/Qwen2.5-3B-Instruct,sample_balanced,8,26.701002200017683,1044,39.09965596719469

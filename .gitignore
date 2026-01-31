@@ -3,6 +3,4 @@ __pycache__/
 *.pyc
 .cache/
 .ipynb_checkpoints/
-results/*.csv
-results/*.json
 *.egg-info/

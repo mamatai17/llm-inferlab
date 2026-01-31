@@ -1,0 +1,7 @@
+model,load_4bit,decode,prompts,blocked_rate,latency_s,tok_per_sec,rougeL,rep_rate,distinct_2
+Qwen/Qwen2.5-3B-Instruct,False,beam4,5,0.2,8.1865,10.2557,0.2897,0.3415,0.8471
+Qwen/Qwen2.5-3B-Instruct,False,greedy,5,0.2,5.3072,11.8023,0.2955,0.2673,0.9157
+Qwen/Qwen2.5-3B-Instruct,False,sample_balanced,5,0.2,5.4105,11.9233,0.333,0.251,0.9188
+mistralai/Mistral-7B-Instruct-v0.2,True,beam4,5,0.2,27.2679,2.6447,0.2598,0.2365,0.9662
+mistralai/Mistral-7B-Instruct-v0.2,True,greedy,5,0.2,9.0716,7.6101,0.2683,0.2234,0.9699
+mistralai/Mistral-7B-Instruct-v0.2,True,sample_balanced,5,0.2,9.124,8.2236,0.255,0.2468,0.9549

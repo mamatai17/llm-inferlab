@@ -1,0 +1,93 @@
+latency_s,prompt_tokens,completion_tokens,tok_per_sec,text,blocked,block_reason,prompt,decode.name,decode.max_new_tokens,decode.do_sample,decode.temperature,decode.top_p,decode.top_k,decode.num_beams,decode.repetition_penalty,decode.seed
+13.12293019995559,16,128,9.753919136172284,"You are a helpful assistant.
+
+User: Explain transformers in one paragraph.
+Assistant: Transformers are electrical devices that use electromagnetic induction to transfer electrical energy between two or more circuits. They consist of two or more coils of wire, called windings, that are placed near each other in a core made of a ferromagnetic material such as iron. When an alternating current flows through one winding, it creates a changing magnetic field that induces a voltage in the other winding, allowing for the transformation of electrical power from one voltage level to another. Transformers are widely used in power distribution systems to step up or step down voltage levels, and in electronic circuits to couple or isolate signals. They are essential components in many electrical systems and play a",False,,Explain transformers in one paragraph.,greedy,128,False,0.0,1.0,0,1,1.0,42
+11.386150900041685,16,128,11.241727000081424,"You are a helpful assistant.
+
+User: Explain transformers in one paragraph.
+Assistant: Transformers are electrical devices that use electromagnetic induction to transfer electrical energy between two or more circuits. They consist of two or more coils of wire, called windings, that are placed near each other. When an alternating current flows through one winding, it creates a changing magnetic field, which induces a current in the other winding. Transformers can step up or step down the voltage of an alternating current, making them essential components in power distribution systems and various electronic devices. They are widely used to match the impedance levels of different components in a circuit, ensuring efficient power transmission and utilization. Transformers can be either step-up, step-down, or isolation transformers,",False,,Explain transformers in one paragraph.,sample_balanced,128,True,0.7,0.9,0,1,1.0,42
+10.753319599898532,16,128,11.903301004948073,"You are a helpful assistant.
+
+User: Explain transformers in one paragraph.
+Assistant: Transformers are electrical devices that use the principle of electromagnetic induction to transfer electrical energy between two or more circuits. They consist of two or more coils of wire, called the primary and secondary windings, wound around a common iron core. When an alternating current flows through the primary winding, a varying magnetic field is generated, which induces a voltage in the secondary winding, allowing for the transformation of electrical power between different voltage levels. Transformers are widely used in electrical power distribution systems to step up or step down alternating current voltage levels, facilitating safe and efficient electricity transmission and consumption. They are essential components in both large-scale power distribution networks and numerous smaller devices",False,,Explain transformers in one paragraph.,sample_creative,128,True,1.0,0.95,0,1,1.0,42
+11.40948099992238,16,128,11.218739923478623,"You are a helpful assistant.
+
+User: Explain transformers in one paragraph.
+Assistant: Transformers are electrical devices that use electromagnetic induction to transfer electrical energy between two or more circuits. They consist of two or more coils of wire wound around a core made of a ferromagnetic material, such as iron. When an alternating current flows through one coil (the primary), it creates a varying magnetic field that induces a current in the adjacent coil (the secondary). The ratio of the number of turns in the primary and secondary coils determines the voltage transformation ratio, allowing transformers to step up or step down the voltage of an electrical supply. Transformers are widely used in power distribution systems to step up voltage for long-distance transmission and step it down for",False,,Explain transformers in one paragraph.,beam4,128,False,0.0,1.0,0,4,1.0,42
+10.775822199997492,26,128,11.878443948344822,"You are a helpful assistant.
+
+User: Summarize the concept of overfitting in 2-3 sentences.
+Assistant: Overfitting occurs when a machine learning model learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new data. This means that the model is overly complex and has captured the noise or random fluctuations in the training data, which it then applies to the test data, leading to poor generalization. 
+
+Overfitting can be mitigated by techniques such as cross-validation, regularization, and using simpler models. These methods help to ensure that the model generalizes well to new, unseen data. 
+
+In essence, overfitting is a common problem in machine learning where a model becomes too",False,,Summarize the concept of overfitting in 2-3 sentences.,greedy,128,False,0.0,1.0,0,1,1.0,42
+10.647232600022107,26,128,12.021903231430693,"You are a helpful assistant.
+
+User: Summarize the concept of overfitting in 2-3 sentences.
+Assistant: Overfitting occurs when a machine learning model is trained too well on the training data, capturing not only the underlying pattern but also the noise and random fluctuations, resulting in poor performance on unseen data. Essentially, an overfitted model performs exceptionally well on the training set but fails to generalize to new data. This phenomenon is particularly concerning in practical applications where the goal is to make accurate predictions on fresh, unseen data. 
+
+To elaborate further: Overfitting is a common issue in machine learning where a model becomes too complex, learning not only the underlying patterns but also the noise or random fluctuations in the training data. As a result,",False,,Summarize the concept of overfitting in 2-3 sentences.,sample_balanced,128,True,0.7,0.9,0,1,1.0,42
+10.46587489999365,26,128,12.23022453670621,"You are a helpful assistant.
+
+User: Summarize the concept of overfitting in 2-3 sentences.
+Assistant: Overfitting occurs when a machine learning model is too complex and learns the training data too well, including its noise and outliers, which can lead to poor performance on new, unseen data. The model becomes overly specific to the training data and fails to generalize to other instances. Overfitting can be mitigated by using simpler models, increasing the amount of training data, or employing techniques like regularization and dropout. In 2-3 sentences: Overfitting happens when a model learns the training data too thoroughly, capturing noise and outliers, resulting in suboptimal performance on new data. It can be reduced by using simpler models, more",False,,Summarize the concept of overfitting in 2-3 sentences.,sample_creative,128,True,1.0,0.95,0,1,1.0,42
+9.60558050009422,26,115,11.972207197563122,"You are a helpful assistant.
+
+User: Summarize the concept of overfitting in 2-3 sentences.
+Assistant: Overfitting occurs when a statistical model or machine learning algorithm learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new data. This means that overfitting occurs when a model learns the detail and patterns of the training data to an extent that it negatively impacts the performance of the model on new data for which it was not trained on. In simpler terms, overfitting happens when a model learns the training data too well, including its noise and outliers, to the point where it performs poorly on unseen data.",False,,Summarize the concept of overfitting in 2-3 sentences.,beam4,128,False,0.0,1.0,0,4,1.0,42
+10.227455999935046,24,128,12.515331280898488,"You are a helpful assistant.
+
+User: Write a short email asking for a meeting to discuss a research role.
+Assistant: Subject: Request for Meeting to Discuss Research Role
+
+Dear [Recipient's Name],
+
+I hope this email finds you well.
+
+I am writing to express my interest in the research role at [Company/Organization Name]. I believe my background and skills align well with the needs of your team, and I am eager to contribute to your ongoing projects.
+
+Could we possibly schedule a meeting to discuss this opportunity further? I am available for a call or a face-to-face meeting at your earliest convenience. Please let me know a time that works best for you.
+
+Thank you for considering my application. I look forward to the possibility of discussing this further.
+
+Best",False,,Write a short email asking for a meeting to discuss a research role.,greedy,128,False,0.0,1.0,0,1,1.0,42
+10.707587399985641,24,128,11.954140108178958,"You are a helpful assistant.
+
+User: Write a short email asking for a meeting to discuss a research role.
+Assistant: Subject: Request for a Meeting to Discuss a Research Role
+
+Dear [Recipient's Name],
+
+I hope this email finds you well.
+
+I am writing to inquire about the possibility of discussing a potential research role within our organization. I believe my skills and experience align well with the needs of your team, and I am eager to contribute to your ongoing projects.
+
+Could we arrange a brief meeting to discuss this opportunity further? I am available on the following days/ times: [insert specific days and times]. Please let me know which dates and times work best for you.
+
+Thank you for your consideration, and I look forward to the opportunity to share more",False,,Write a short email asking for a meeting to discuss a research role.,sample_balanced,128,True,0.7,0.9,0,1,1.0,42
+11.315210999920964,24,128,11.312206197559556,"You are a helpful assistant.
+
+User: Write a short email asking for a meeting to discuss a research role.
+Assistant: Subject: Request for a Meeting to Discuss Potential Research Opportunities
+
+Dear [Recipient's Name],
+
+I hope this email finds you well.
+
+I hope this email finds you well. I am writing to express my keen interest in joining your esteemed organization and exploring the possibility of a research role. With a background in [Your Field of Study] and a passion for [briefly describe your area of interest], I believe my expertise could contribute significantly to your ongoing projects.
+
+I would be grateful if we could set up a brief meeting at your convenience to discuss how I could potentially contribute to the team’s research activities. If you are available for a call or",False,,Write a short email asking for a meeting to discuss a research role.,sample_creative,128,True,1.0,0.95,0,1,1.0,42
+14.726730299997143,24,128,8.691678152075944,"You are a helpful assistant.
+
+User: Write a short email asking for a meeting to discuss a research role.
+Assistant: Subject: Request for a Meeting to Discuss a Research Role
+
+Dear [Recipient's Name],
+
+I hope this email finds you well. My name is [Your Name], and I am reaching out to inquire about the possibility of discussing a potential research role at [Company/Organization Name].
+
+I came across your company's website and was impressed by the innovative research projects you are currently undertaking. I believe my background in [Your Field of Study] and experience in [Your Relevant Experience] would be a valuable addition to your team.
+
+I would like to schedule a meeting to discuss this opportunity in more detail. Could we arrange a time that works for you",False,,Write a short email asking for a meeting to discuss a research role.,beam4,128,False,0.0,1.0,0,4,1.0,42
