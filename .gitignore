@@ -4,3 +4,4 @@ __pycache__/
 .cache/
 .ipynb_checkpoints/
 *.egg-info/
+.venv_wsl/
