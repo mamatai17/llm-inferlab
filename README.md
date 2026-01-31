@@ -95,6 +95,13 @@ python scripts\plot_results.py
 
 ---
 
+## Notes (Hardware / Backend)
+- HF benchmarks were run on **Qwen2.5-3B-Instruct**.
+- vLLM benchmarks were run on **Qwen2.5-1.5B-Instruct** under **WSL2** due to 8GB VRAM limits on an RTX 4060 Laptop GPU.
+- Beam search is evaluated only for the HF backend. vLLM benchmarks focus on greedy + sampling due to SamplingParams limitations in vLLM v0.15.
+
+---
+
 ## License
 
 MIT
